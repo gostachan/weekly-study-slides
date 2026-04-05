@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<!-- saved from url=(0091)https://speakerdeck.com/player/f0b0f899b002434692d4f282e5e2a476?title=false&skipResize=true -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title> ソフトウェア設計の課題・原則・実践技法 - Speaker Deck</title>
+  <link rel="stylesheet" href="./player-c12f5217e8143a4c630b6037d45ed8f6effb4fabc9d368157e0cd6feaa4e513f.css">
+  <script type="text/javascript" async="" src="./analytics.js"></script><script type="text/javascript" async="" src="./js(1)"></script><script src="./saved_resource" async="" crossorigin="anonymous"></script><script id="facebook-jssdk" src="./sdk.js"></script><script src="./player-c184f7d80f7ee0679de9.js"></script>
+  <meta name="accent-color" content="#009287">
+    <meta name="stats-owner_id" content="1863071">
+  <meta name="stats-talk_id" content="1468996">
+  <meta name="stats-view_type" content="player">
+  <meta name="stats-origin_referrer" content="https://speakerdeck.com/masuda220/sohutoueashe-ji-noke-ti-yuan-ze-shi-jian-ji-fa">
+
+
+  <meta name="viewport" content="user-scalable=no, width=device-width, initial-scale=1, maximum-scale=1">
+<style type="text/css" data-fbcssmodules="css:fb.css.base css:fb.css.dialog css:fb.css.iframewidget">.fb_hidden{position:absolute;top:-10000px;z-index:10001}.fb_reposition{overflow:hidden;position:relative}.fb_invisible{display:none}.fb_reset{background:none;border:0px;border-spacing:0;color:#000;cursor:auto;direction:ltr;font-family:lucida grande,tahoma,verdana,arial,sans-serif;font-size:11px;font-style:normal;font-variant:normal;font-weight:400;letter-spacing:normal;line-height:1;margin:0;overflow:visible;padding:0;text-align:left;text-decoration:none;text-indent:0;text-shadow:none;text-transform:none;visibility:visible;white-space:normal;word-spacing:normal}.fb_reset>div{overflow:hidden}@keyframes fb_transform{0%{opacity:0;transform:scale(.95)}to{opacity:1;transform:scale(1)}}.fb_animate{animation:fb_transform .3s forwards}
+
+.fb_dialog{background:#525252b3;position:absolute;top:-10000px;z-index:10001}.fb_dialog_advanced{border-radius:8px;padding:10px}.fb_dialog_content{background:#fff;color:#373737}.fb_dialog_close_icon{background:url(https://connect.facebook.net/rsrc.php/v4/yq/r/IE9JII6Z1Ys.png) no-repeat scroll 0 0 transparent;cursor:pointer;display:block;height:15px;position:absolute;right:18px;top:17px;width:15px}.fb_dialog_mobile .fb_dialog_close_icon{left:5px;right:auto;top:5px}.fb_dialog_padding{background-color:transparent;position:absolute;width:1px;z-index:-1}.fb_dialog_close_icon:hover{background:url(https://connect.facebook.net/rsrc.php/v4/yq/r/IE9JII6Z1Ys.png) no-repeat scroll 0 -15px transparent}.fb_dialog_close_icon:active{background:url(https://connect.facebook.net/rsrc.php/v4/yq/r/IE9JII6Z1Ys.png) no-repeat scroll 0 -30px transparent}.fb_dialog_iframe{line-height:0}.fb_dialog_content .dialog_title{background:#6d84b4;border:1px solid #365899;color:#fff;font-size:14px;font-weight:700;margin:0}.fb_dialog_content .dialog_title>span{background:url(https://connect.facebook.net/rsrc.php/v4/yd/r/Cou7n-nqK52.gif) no-repeat 5px 50%;float:left;padding:5px 0 7px 26px}body.fb_hidden{height:100%;left:0;margin:0;overflow:visible;position:absolute;top:-10000px;transform:none;width:100%}.fb_dialog.fb_dialog_mobile.loading{background:url(https://connect.facebook.net/rsrc.php/v4/ya/r/3rhSv5V8j3o.gif) #fff no-repeat 50% 50%;min-height:100%;min-width:100%;overflow:hidden;position:absolute;top:0;z-index:10001}.fb_dialog.fb_dialog_mobile.loading.centered{background:none;height:auto;min-height:initial;min-width:initial;width:auto}.fb_dialog.fb_dialog_mobile.loading.centered #fb_dialog_loader_spinner{width:100%}.fb_dialog.fb_dialog_mobile.loading.centered .fb_dialog_content{background:none}.loading.centered #fb_dialog_loader_close{clear:both;color:#fff;display:block;font-size:18px;padding-top:20px}#fb-root #fb_dialog_ipad_overlay{background:#0006;inset:0;min-height:100%;position:absolute;width:100%;z-index:10000}#fb-root #fb_dialog_ipad_overlay.hidden{display:none}.fb_dialog.fb_dialog_mobile.loading iframe{visibility:hidden}.fb_dialog_mobile .fb_dialog_iframe{position:sticky;top:0}.fb_dialog_content .dialog_header{background:linear-gradient(from(#738aba),to(#2c4987));border-bottom:1px solid;border-color:#043b87;box-shadow:#fff 0 1px 1px -1px inset;color:#fff;font:700 14px Helvetica,sans-serif;text-overflow:ellipsis;text-shadow:rgba(0,30,84,.296875) 0px -1px 0px;vertical-align:middle;white-space:nowrap}.fb_dialog_content .dialog_header table{height:43px;width:100%}.fb_dialog_content .dialog_header td.header_left{font-size:12px;padding-left:5px;vertical-align:middle;width:60px}.fb_dialog_content .dialog_header td.header_right{font-size:12px;padding-right:5px;vertical-align:middle;width:60px}.fb_dialog_content .touchable_button{background:linear-gradient(from(#4267B2),to(#2a4887));background-clip:padding-box;border:1px solid #29487d;border-radius:3px;display:inline-block;line-height:18px;margin-top:3px;max-width:85px;padding:4px 12px;position:relative}.fb_dialog_content .dialog_header .touchable_button input{background:none;border:none;color:#fff;font:700 12px Helvetica,sans-serif;margin:2px -12px;padding:2px 6px 3px;text-shadow:rgba(0,30,84,.296875) 0px -1px 0px}.fb_dialog_content .dialog_header .header_center{color:#fff;font-size:16px;font-weight:700;line-height:18px;text-align:center;vertical-align:middle}.fb_dialog_content .dialog_content{background:url(https://connect.facebook.net/rsrc.php/v4/y9/r/jKEcVPZFk-2.gif) no-repeat 50% 50%;border:1px solid #4A4A4A;border-bottom:0;border-top:0;height:150px}.fb_dialog_content .dialog_footer{background:#f5f6f7;border:1px solid #4A4A4A;border-top-color:#ccc;height:40px}#fb_dialog_loader_close{float:left}.fb_dialog.fb_dialog_mobile .fb_dialog_close_icon{visibility:hidden}#fb_dialog_loader_spinner{animation:rotateSpinner 1.2s linear infinite;background-color:transparent;background-image:url(https://connect.facebook.net/rsrc.php/v4/y2/r/onuUJj0tCqE.png);background-position:50% 50%;background-repeat:no-repeat;height:24px;width:24px}@keyframes rotateSpinner{0%{transform:rotate(0)}to{transform:rotate(360deg)}}
+
+.fb_iframe_widget{display:inline-block;position:relative}.fb_iframe_widget span{display:inline-block;position:relative;text-align:justify}.fb_iframe_widget iframe{position:absolute}.fb_iframe_widget_fluid_desktop,.fb_iframe_widget_fluid_desktop span,.fb_iframe_widget_fluid_desktop iframe{max-width:100%}.fb_iframe_widget_fluid_desktop iframe{min-width:220px;position:relative}.fb_iframe_widget_lift{z-index:1}.fb_iframe_widget_fluid{display:inline}.fb_iframe_widget_fluid span{width:100%}
+</style></head>
+<body>
+  <div id="player" class="slides" data-referer="https://speakerdeck.com/masuda220/sohutoueashe-ji-noke-ti-yuan-ze-shi-jian-ji-fa" data-host="speakerdeck.com">
+    
+    <div class="sd-player js-sd-player fullscreen-supported show-controls" data-start-slide="0" data-url="https://speakerdeck.com/masuda220/sohutoueashe-ji-noke-ti-yuan-ze-shi-jian-ji-fa" data-ratio="1.7777777777777777" style="touch-action: pan-y; user-select: none; -webkit-user-drag: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);">
+
+      <div id="sd-player-links" class="sd-player-links"></div>
+      <div class="sd-player-link-badge-container">
+        <button type="button" role="tooltip" data-microtip-position="bottom-left" aria-label="Toggle links" class="sd-player-link-badge js-sd-player-link-badge" hidden="true">
+          <span class="sd-player-link-badge-icon">
+            <svg class="icon icon-link-45deg icon-badge"><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-link-45deg"></use></svg>
+          </span>
+          <span class="sd-player-link-badge-count js-sd-player-link-badge-count position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"></span>
+        </button>
+      </div>
+      <div class="sd-player-link-modal js-sd-player-link-modal" hidden="true">
+        <div class="sd-player-link-modal-overlay js-sd-player-link-modal-overlay"></div>
+        <div class="sd-player-link-modal-content">
+          <button type="button" class="sd-player-link-modal-close js-sd-player-link-modal-close">×</button>
+          <div class="sd-player-link-modal-input-group">
+            <input type="text" class="sd-player-link-modal-url js-sd-player-link-modal-url" readonly="">
+          </div>
+          <div class="sd-player-link-modal-buttons">
+            <button type="button" class="sd-player-link-modal-btn sd-player-link-modal-copy js-sd-player-link-modal-copy">Copy</button>
+            <button type="button" class="sd-player-link-modal-btn sd-player-link-modal-open js-sd-player-link-modal-open">Open</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sd-player-controls">
+        <div class="sd-player-controls-wrapper">
+          <button type="button" class="sd-player-previous sd-player-button js-sd-player-previous active" aria-label="Previous slide">
+            <svg class="icon icon-chevron-left icon-player"><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-chevron-left"></use></svg>
+          </button>
+          <button type="button" class="sd-player-next sd-player-button js-sd-player-next active" aria-label="Next slide">
+            <svg class="icon icon-chevron-right icon-player"><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-chevron-right"></use></svg>
+          </button>
+        </div>
+        <div class="sd-player-spacer"></div>
+
+        <div class="sd-player-controls-wrapper">
+
+            <button type="button" role="tooltip" data-microtip-position="top" aria-label="Share" class="sd-player-share sd-player-button active js-sd-player-share">
+              <svg class="icon icon-share icon-player"><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-share"></use></svg>
+            </button>
+          <button type="button" role="tooltip" data-microtip-position="top-left" aria-label="Fullscreen" class="sd-player-fullscreen sd-player-button active js-fullscreen-toggle">
+            <svg class="icon icon-fullscreen icon-player sd-player-enable-fullscreen"><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-fullscreen"></use></svg>
+            <svg class="icon icon-fullscreen icon-player sd-player-disable-fullscreen"><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-fullscreen"></use></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="current-slide-note" hidden="true"></div>
+
+      <div class="sd-player-scrubber js-sd-player-scrubber">
+        <div class="sd-player-scrubber-bar">
+          <div class="sd-player-scrubber-progress js-sd-player-scrubber-progress" style="width: 39.1304%;"></div>
+        </div>
+      </div>
+      <div class="sd-player-preview js-sd-player-preview" style="width: 142.222px; height: 80px;"></div>
+        <div class="sd-player-share-menu" hidden="">
+          <div class="sd-player-share-menu-overlay js-sd-player-share-close"></div>
+          <div class="sd-player-share-menu-container">
+            <div class="sd-player-share-menu-group sd-player-share-menu-group-head">
+              <button class="sd-player-share-menu-option active js-sd-player-share-selector" data-select="link" data-group="type">Link</button>
+                <button class="sd-player-share-menu-option js-sd-player-share-selector" data-select="embed" data-group="type">Embed</button>
+                <button class="sd-player-share-menu-option js-sd-player-share-selector" data-select="share" data-group="type">Share</button>
+              <button aria-label="Close share menu" class="sd-player-share-menu-exit js-sd-player-share-close"><svg class="icon icon-x "><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-x"></use></svg></button>
+            </div>
+            <div class="sd-player-share-menu-group">
+              <button class="sd-player-share-menu-option active js-sd-player-share-selector" data-select="beginning" data-group="start">Beginning</button>
+              <button class="sd-player-share-menu-option js-sd-player-share-selector" data-select="slide" data-group="start">This slide</button>
+            </div>
+            <div class="sd-player-share-menu-buttons">
+              <div class="sd-player-share-menu-action active" data-selected-by="link" data-group="type">
+                <button class="sd-player-btn sd-player-share-menu-action js-sd-player-link-start active" data-selected-by="beginning" data-group="start" data-clipboard-text="https://speakerdeck.com/masuda220/sohutoueashe-ji-noke-ti-yuan-ze-shi-jian-ji-fa">Copy link URL</button>
+                <button class="sd-player-btn sd-player-share-menu-action js-sd-player-link-slide" data-selected-by="slide" data-group="start" data-clipboard-text="">Copy link URL</button>
+              </div>
+              <div class="sd-player-share-menu-action sd-player-share-menu-action-stacked" data-selected-by="embed" data-group="type">
+                  <button class="sd-player-btn sd-player-btn-mb sd-player-share-menu-action active iframe-sd-player-embed-start" data-selected-by="beginning" data-group="start" data-clipboard-text="&lt;div class=&quot;deck-embed js-deck-embed&quot; style=&quot;aspect-ratio:1024/576;&quot; data-ratio=&quot;1.7777777777777777&quot; data-state=&quot;processed&quot;&gt;
+    &lt;div class=&quot;speakerdeck-embed&quot; data-title=&quot;false&quot; data-skip-resize=&quot;true&quot; data-id=&quot;f0b0f899b002434692d4f282e5e2a476&quot; data-name=&quot; ソフトウェア設計の課題・原則・実践技法&quot; data-ratio=&quot;1.7777777777777777&quot; data-host=&quot;speakerdeck.com&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+">Copy iframe embed code</button>
+                  <button class="sd-player-btn sd-player-btn-mb sd-player-share-menu-action iframe-sd-player-embed-slide" data-selected-by="slide" data-group="start" data-clipboard-text="">Copy iframe embed code</button>
+                  <button class="sd-player-btn sd-player-share-menu-action active js-sd-player-embed-start" data-selected-by="beginning" data-group="start" data-clipboard-text="&lt;script defer class=&quot;speakerdeck-embed&quot; data-id=&quot;f0b0f899b002434692d4f282e5e2a476&quot; data-ratio=&quot;1.7777777777777777&quot; src=&quot;//speakerdeck.com/assets/embed.js&quot;&gt;&lt;/script&gt;">Copy javascript embed code</button>
+                  <button class="sd-player-btn sd-player-share-menu-action js-sd-player-embed-slide" data-selected-by="slide" data-group="start" data-clipboard-text="">Copy javascript embed code</button>
+              </div>
+                <div class="sd-player-share-menu-action" data-selected-by="share" data-group="type">
+                  <div class="sd-player-share-menu-action active js-sd-player-share-start" data-selected-by="beginning" data-group="start">
+                    <button class="fb-share-button js-facebook-button-start sd-player-btn" data-url="https://speakerdeck.com/masuda220/sohutoueashe-ji-noke-ti-yuan-ze-shi-jian-ji-fa" data-app_id="1428152667543587"><svg class="icon icon-facebook "><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-facebook"></use></svg> Share</button>
+                    <a class="sd-player-btn twitter-share-button js-twitter-button-start" href="https://x.com/intent/tweet?text=%20%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E8%A8%AD%E8%A8%88%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%83%BB%E5%8E%9F%E5%89%87%E3%83%BB%E5%AE%9F%E8%B7%B5%E6%8A%80%E6%B3%95&amp;url=https://speakerdeck.com/masuda220/sohutoueashe-ji-noke-ti-yuan-ze-shi-jian-ji-fa" target="_blank"><svg class="icon icon-twitter-x "><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-twitter-x"></use></svg> Tweet</a>
+                  </div>
+                  <div class="sd-player-share-menu-action js-sd-player-share-slide" data-selected-by="slide" data-group="start">
+                    <button class="fb-share-button js-facebook-button-slide sd-player-btn" data-url="https://speakerdeck.com/masuda220/sohutoueashe-ji-noke-ti-yuan-ze-shi-jian-ji-fa" data-app_id="1428152667543587"><svg class="icon icon-facebook "><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-facebook"></use></svg> Share</button>
+                    <a class="sd-player-btn twitter-share-button js-twitter-button-slide" href="https://x.com/intent/tweet?text=%20%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E8%A8%AD%E8%A8%88%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%83%BB%E5%8E%9F%E5%89%87%E3%83%BB%E5%AE%9F%E8%B7%B5%E6%8A%80%E6%B3%95&amp;url=https://speakerdeck.com/masuda220/sohutoueashe-ji-noke-ti-yuan-ze-shi-jian-ji-fa?slide=1" target="_blank"><svg class="icon icon-twitter-x "><use xlink:href="/icons/icons.svg?v=2026-02-08#icon-twitter-x"></use></svg> Tweet</a>
+                  </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      <div class="sd-player-presenter">
+        <div class="sd-player-presenter-container js-sd-player-presenter">
+          <div class="sd-player-slide sd-player-presenter-previous js-sd-player-previous-slide" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_17.jpg?37465659&quot;);"></div>
+          <div class="sd-player-slide sd-player-presenter-current js-sd-player-current-slide" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_18.jpg?37465660&quot;);"></div>
+          <div class="sd-player-slide sd-player-presenter-next js-sd-player-next-slide" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_19.jpg?37465661&quot;);"></div>
+        </div>
+      </div>
+      <div class="sd-player-slides js-sd-player-slides">
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_0.jpg?37465642" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_0.jpg?37465642" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_0.jpg?37465642&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 1</h2>
+              <h3>Slide 1 text</h3>
+              <div class="sd-player-slides--text">
+                  ソフトウェア設計の
+課題・原則・実践技法
+2025年11月21日
+有限会社システム設計 増田 亨
+#アーキテクチャcon_findy
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_1.jpg?37465643" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_1.jpg?37465643" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_1.jpg?37465643&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 2</h2>
+              <h3>Slide 2 text</h3>
+              <div class="sd-player-slides--text">
+                  自己紹介
+専門領域
+• 業務系アプリケーションの開発
+最近の仕事
+• 大きな泥団子退治のお手伝い
+• エンジニアの設計スキル向上のお手伝い
+2
+増田 亨（masuda220）
+著書(2017)
+訳書(2024)
+＊１
+＊2
+*1 増田 亨(2017) 『現場で役立つシステム設計の原則』技術評論社
+*2 Vlad Khononov(著) 増田 亨、綿引 琢磨(訳) 2024 『ドメイン駆動設計をはじめよう』オライリージャパン
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_2.jpg?37465644" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_2.jpg?37465644" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_2.jpg?37465644&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 3</h2>
+              <h3>Slide 3 text</h3>
+              <div class="sd-player-slides--text">
+                  お話する内容
+① ソフトウェア設計の課題
+② 良い設計を生み出すための基本原則
+✓ 変更容易性に焦点を合わせる
+✓ 事業活動を理解して設計判断する
+③ ソフトウェア設計の実践技法
+✓ 乱雑なコードの整理整頓
+（参考）戦略的なデータマネージメントの実践技法
+3
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_3.jpg?37465645" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_3.jpg?37465645" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_3.jpg?37465645&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 4</h2>
+              <h3>Slide 4 text</h3>
+              <div class="sd-player-slides--text">
+                  ①ソフトウェア設計の課題
+4
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_4.jpg?37465646" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_4.jpg?37465646" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_4.jpg?37465646&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 5</h2>
+              <h3>Slide 5 text</h3>
+              <div class="sd-player-slides--text">
+                  ソフトウェア開発の目的
+ソフトウェアシステムは
+事業活動を効率的かつ効果的に進めるための
+さまざまな仕組みの一つ
+ソフトウェアシステムを開発し運用する目的は
+高業績を持続させること
+5
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_5.jpg?37465647" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_5.jpg?37465647" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_5.jpg?37465647&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 6</h2>
+              <h3>Slide 6 text</h3>
+              <div class="sd-player-slides--text">
+                  事業活動とソフトウェアシステムの連動性
+広く連動する
+あらゆる事業活動のデジタル化が進んでいる
+深く連動する
+• 旧来：データのCRUDと単純な加工（状況判断と行動は人間）
+• 現在：状況判断・推論・決定をソフトウェアシステムに組み込む
+双方向に影響する
+• 事業活動の変化がソフトウェアシステムを変化させる
+• ソフトウェアシステムの変化が事業活動を変化させる
+• 影響する範囲が広く深い → 相互作用しながらともに発展していく
+6
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_6.jpg?37465648" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_6.jpg?37465648" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_6.jpg?37465648&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 7</h2>
+              <h3>Slide 7 text</h3>
+              <div class="sd-player-slides--text">
+                  ソフトウェア設計の課題
+事業活動と広く深く連動するソフトウェアは複雑である
+事業活動の変化と連動しソフトウェアは変化を繰り返す
+事業活動と同様に未知の課題に不確実な状況で取り組む
+あらゆる事業活動と同様に、
+設計に使える時間と資源は限られている
+7
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_7.jpg?37465649" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_7.jpg?37465649" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_7.jpg?37465649&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 8</h2>
+              <h3>Slide 8 text</h3>
+              <div class="sd-player-slides--text">
+                  ②良い設計を生み出す基本原則
+8
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_8.jpg?37465650" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_8.jpg?37465650" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_8.jpg?37465650&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 9</h2>
+              <h3>Slide 9 text</h3>
+              <div class="sd-player-slides--text">
+                  良い設計を生み出す２つの原則
+変更容易性に焦点を合わせる
+事業活動を理解して設計判断する
+9
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_9.jpg?37465651" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_9.jpg?37465651" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_9.jpg?37465651&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 10</h2>
+              <h3>Slide 10 text</h3>
+              <div class="sd-player-slides--text">
+                  変更容易性に焦点を合わせる
+10
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_10.jpg?37465652" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_10.jpg?37465652" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_10.jpg?37465652&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 11</h2>
+              <h3>Slide 11 text</h3>
+              <div class="sd-player-slides--text">
+                  設計とは何か？
+ある目的のために、
+形の無いところに形を与え、
+その形を変え続ける活動
+11
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_11.jpg?37465653" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_11.jpg?37465653" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_11.jpg?37465653&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 12</h2>
+              <h3>Slide 12 text</h3>
+              <div class="sd-player-slides--text">
+                  良い設計は悪い設計よりも変更しやすい
+12
+『達人プログラマー ―熟達に向けたあなたの旅』第２版
+Andrew Hunt(著)David Thomas(著)村上雅章(訳) 2020年 発行：オーム社
+セクション８ よい設計の本質 Tips14
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_12.jpg?37465654" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_12.jpg?37465654" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_12.jpg?37465654&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 13</h2>
+              <h3>Slide 13 text</h3>
+              <div class="sd-player-slides--text">
+                  より実践的なソフトウェア設計の本質
+整理整頓されたコードは
+乱雑なコードよりも
+変更が楽で安全である
+13
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_13.jpg?37465655" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_13.jpg?37465655" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_13.jpg?37465655&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 14</h2>
+              <h3>Slide 14 text</h3>
+              <div class="sd-player-slides--text">
+                  良い設計と悪い設計
+14
+事業価値を生み出す
+変更が楽で安全
+整理整頓されたコード
+変更が厄介で危険
+乱雑なコード
+事業に損失をもたらす
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_14.jpg?37465656" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_14.jpg?37465656" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_14.jpg?37465656&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 15</h2>
+              <h3>Slide 15 text</h3>
+              <div class="sd-player-slides--text">
+                  事業活動を理解して設計判断する
+15
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_15.jpg?37465657" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_15.jpg?37465657" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_15.jpg?37465657&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 16</h2>
+              <h3>Slide 16 text</h3>
+              <div class="sd-player-slides--text">
+                  事業活動を理解して設計判断する
+設計改善（整理整頓）に使える時間は限られている
+ソフトウェアシステム全体の
+どこを、いつ、どこまで整理整頓するか
+費用対効果の高い個所を事業視点で判断する
+16
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_16.jpg?37465658" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_16.jpg?37465658" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_16.jpg?37465658&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 17</h2>
+              <h3>Slide 17 text</h3>
+              <div class="sd-player-slides--text">
+                  事業戦略とソフトウェアの実装を結びつける
+✓ 高業績を持続させるための事業戦略（差別化戦略）とソ
+フトウェアの実装を結びつける
+✓ 差別化戦略に適合する、ソフトウェアの設計方針と開発
+の優先順位を見つける
+✓ 差別化への影響が少ない個所は簡略に済ませる
+（やらない選択）
+17
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_17.jpg?37465659" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_17.jpg?37465659" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_17.jpg?37465659&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 18</h2>
+              <h3>Slide 18 text</h3>
+              <div class="sd-player-slides--text">
+                  事業活動を理解して設計するための参考図書
+18
+【エッセンシャル版】
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_18.jpg?37465660" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_18.jpg?37465660" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_18.jpg?37465660&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 19</h2>
+              <h3>Slide 19 text</h3>
+              <div class="sd-player-slides--text">
+                  19
+競合他社との差別化
+中核の
+業務領域
+業務ロジック
+の複雑さ
+変更容易性
+の改善に
+継続的に
+取り組む
+簡略に済ませる
+模倣または購入
+他社と同じ 自社独自
+一般
+一般または
+補完
+補完
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_19.jpg?37465661" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_19.jpg?37465661" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_19.jpg?37465661&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 20</h2>
+              <h3>Slide 20 text</h3>
+              <div class="sd-player-slides--text">
+                  業務領域の分類と開発方針の違い
+中核 一般 補完
+競争優位性 ◎ × 〇
+複雑さ ◎ ○ ×
+変化 ◎ × △
+開発方針 独自開発
+模倣または
+購入
+CRUD/ETLの
+簡易開発
+20
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_20.jpg?37465662" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_20.jpg?37465662" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_20.jpg?37465662&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 21</h2>
+              <h3>Slide 21 text</h3>
+              <div class="sd-player-slides--text">
+                  ③ソフトウェ設計の実践技法
+21
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_21.jpg?37465663" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_21.jpg?37465663" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_21.jpg?37465663&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 22</h2>
+              <h3>Slide 22 text</h3>
+              <div class="sd-player-slides--text">
+                  良い設計を生み出す２つの原則
+変更容易性に焦点を合わせる
+事業活動を理解して設計判断する
+22
+再掲
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_22.jpg?37465664" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_22.jpg?37465664" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_22.jpg?37465664&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 23</h2>
+              <h3>Slide 23 text</h3>
+              <div class="sd-player-slides--text">
+                  良い設計を生み出す２つの原則
+変更容易性に焦点を合わせる
+事業活動を理解して設計判断する
+23
+どう実践するか？
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_23.jpg?37465665" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_23.jpg?37465665" data-slide-note="" data-links="[]" style="background-image: url(&quot;https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_23.jpg?37465665&quot;);">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 24</h2>
+              <h3>Slide 24 text</h3>
+              <div class="sd-player-slides--text">
+                  設計改善の費用対効果を最大にする
+小さな設計改善を開発組織全体で継続する
+戦略的に重要な個所を重点的に設計改善する
+24
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_24.jpg?37465666" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_24.jpg?37465666" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 25</h2>
+              <h3>Slide 25 text</h3>
+              <div class="sd-player-slides--text">
+                  設計改善の費用対効果を最大にする
+小さな設計改善を開発組織全体で継続する
+戦略的に重要な個所を重点的に設計改善する
+設計改善に使える時間は限られている
+25
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_25.jpg?37465667" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_25.jpg?37465667" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 26</h2>
+              <h3>Slide 26 text</h3>
+              <div class="sd-player-slides--text">
+                  実践的で効果的なアプローチ
+✓ 機能修正や機能追加の重要度を事業視点で判断する
+✓ 重要な機能修正や機能追加の対象範囲に限定して
+乱雑なコードを整理整頓する
+✓ 乱雑なコードを整理整頓することで、
+変更が楽で安全になった効果を検証する
+26
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_26.jpg?37465668" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_26.jpg?37465668" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 27</h2>
+              <h3>Slide 27 text</h3>
+              <div class="sd-player-slides--text">
+                  ソフトウェア設計のアンチパターン
+⚫ 初期の設計（情報不足の設計）に時間をかける
+⚫ 事業的に重要度が低い場所の設計改善に時間をかける
+⚫ 乱雑なコードを整理整頓しないで機能を修正追加する
+⚫ 機能の修正追加が不要な個所を整理整頓する
+27
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_27.jpg?37465669" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_27.jpg?37465669" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 28</h2>
+              <h3>Slide 28 text</h3>
+              <div class="sd-player-slides--text">
+                  設計改善（コードの整理整頓）三つのレベル
+➢ 小さな設計改善
+➢ 大きな設計改善
+➢ 戦略的な設計改善
+• 三つのレベルを並行して進める（段階論ではない）
+• 下に行くほど、効果がはっきりするのに時間がかかる
+• 下に行くほど、良い設計か悪い設計か判断が難しい
+28
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_28.jpg?37465670" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_28.jpg?37465670" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 29</h2>
+              <h3>Slide 29 text</h3>
+              <div class="sd-player-slides--text">
+                  小さな設計改善 初級レベル
+① 不要なコードを削除する（ノイズを減らす）
+• コメントアウトされたコード
+• 使われていない（であろう）コード
+• 余計なコメント、間違っている（であろう）コメント
+② チャンキング（異なる関心事の境界を見つける）
+• 改行を使って、式や文を複数行に分ける
+• 改行を使って、多数のフィールド変数や多数の文をグループ分けする
+③ グループ分けした単位に名前を付ける
+• 説明用変数を使う（ 例：boolean isValid = 数量 &gt; 0 )
+• メソッドに抽出する ( 例 boolean isValid() {return 数量 &gt; 0;}
+29
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_29.jpg?37465671" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_29.jpg?37465671" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 30</h2>
+              <h3>Slide 30 text</h3>
+              <div class="sd-player-slides--text">
+                  小さな設計改善 中級レベル
+関連するロジックとデータを一つのクラスに集め（カプセル化）、
+クラス名とメソッド名で意図を説明する
+① 算術演算/比較演算/論理演算のカプセル化
+プリミティブなデータ型とそれを使った演算を一つのクラスに集める
+② コレクション操作のカプセル化
+コレクション型のデータとそのループ処理を一つのクラスに集める
+③ 区分を使った条件分岐のカプセル化
+条件ごとの定数やロジックをenumクラスに集めて整理する
+30
+→値オブジェクト
+→コレクションオブジェクト
+→区分オブジェクト
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_30.jpg?37465672" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_30.jpg?37465672" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 31</h2>
+              <h3>Slide 31 text</h3>
+              <div class="sd-player-slides--text">
+                  小さな設計改善の参考図書
+31
+第１部 整頓
+第Ⅱ部 管理術
+第3章 コードの不吉な臭い
+４章～１０章
+１章 ちいさくまとめてわかりやすく
+２章 場合分けのロジックを整理する
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_31.jpg?37465673" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_31.jpg?37465673" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 32</h2>
+              <h3>Slide 32 text</h3>
+              <div class="sd-player-slides--text">
+                  大きな設計改善（小さな改善を積み重ねる方向）
+① 計算判断・出力・入力の三つの関心事を
+クラスとパッケージを使って切り離す
+a. 出力のデータ構造に影響された計算判断クラスを作らない
+b. 入力のデータ構造に影響された計算判断クラスを作らない
+c. 出力クラス、入力クラスに計算判断ロジックを持ち込まない
+② アプリケーション特化のデータ型（値オブジェクト、
+コレクションオブジェクト、区分オブジェクト）を
+使って計算判断ロジックを記述する
+計算判断ロジックを記述するクラスでは、プリミティブなデータ型
+(int, String, LocalDate, … )とプリミティブな操作を隠蔽する
+32
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_32.jpg?37465674" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_32.jpg?37465674" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 33</h2>
+              <h3>Slide 33 text</h3>
+              <div class="sd-player-slides--text">
+                  大きな設計改善の参考図書
+33
+3章 業務ロジックをわかりやすく整理
+4章 ドメインモデルの考え方で設計する
+第12章 大きなリファクタリング
+第Ⅲ部 深い洞察に向かう
+リファクタリング
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_33.jpg?37465675" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_33.jpg?37465675" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 34</h2>
+              <h3>Slide 34 text</h3>
+              <div class="sd-player-slides--text">
+                  戦略的な設計改善（戦略的なコード整理）
+✓ 事業戦略とソフトウェアの実装を結びつける
+✓ 差別化戦略に適合する、ソフトウェアの設計方針と開発
+の優先順位を見つける
+✓ 差別化への影響が少ない個所は簡略に済ませる
+（やらない選択）
+34
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_34.jpg?37465676" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_34.jpg?37465676" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 35</h2>
+              <h3>Slide 35 text</h3>
+              <div class="sd-player-slides--text">
+                  事業戦略とソフトウェアの実装を結びつける
+35
+差別化
+戦略
+競合他社と異なる
+自社独自の価値提案
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_35.jpg?37465677" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_35.jpg?37465677" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 36</h2>
+              <h3>Slide 36 text</h3>
+              <div class="sd-player-slides--text">
+                  事業戦略とソフトウェアの実装を結びつける
+36
+差別化
+戦略
+競合他社と異なる
+自社独自の価値提案
+ビジネス
+ルール
+差別化戦略の実行手段
+適切な行動を刺激
+不適切な行動を制限
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_36.jpg?37465678" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_36.jpg?37465678" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 37</h2>
+              <h3>Slide 37 text</h3>
+              <div class="sd-player-slides--text">
+                  事業戦略とソフトウェアの実装を結びつける
+37
+差別化
+戦略
+競合他社と異なる
+自社独自の価値提案
+ビジネス
+ルール
+差別化戦略の実行手段
+適切な行動を刺激
+不適切な行動を制限
+業務
+ロジック
+ビジネスルールに基づく
+計算判断ロジックの実装
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_37.jpg?37465679" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_37.jpg?37465679" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 38</h2>
+              <h3>Slide 38 text</h3>
+              <div class="sd-player-slides--text">
+                  38
+競合他社との差別化
+中核の
+業務領域
+業務ロジック
+の複雑さ
+変更容易性
+の改善に
+重点的に
+取り組む
+簡略に済ませる
+模倣または購入
+他社と同じ 自社独自
+一般
+一般または
+補完
+補完
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_38.jpg?37465680" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_38.jpg?37465680" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 39</h2>
+              <h3>Slide 39 text</h3>
+              <div class="sd-player-slides--text">
+                  戦略的な設計改善の参考図書
+39
+【エッセンシャル版】
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_39.jpg?37465681" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_39.jpg?37465681" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 40</h2>
+              <h3>Slide 40 text</h3>
+              <div class="sd-player-slides--text">
+                  まとめ
+① 事業活動とソフトウェアシステムは、広く深く連動して、
+双方向で作用しながら発展を続ける
+② ソフトウェアの変更容易性が事業価値を生む
+③ 整理整頓されたコードは乱雑なコードより変更が楽で安全
+④ 事業戦略とソフトウェアの実装を結びつける
+40
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_40.jpg?37465682" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_40.jpg?37465682" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 41</h2>
+              <h3>Slide 41 text</h3>
+              <div class="sd-player-slides--text">
+                  （参考）
+戦略的データマネージメントの実践技法
+41
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_41.jpg?37465683" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_41.jpg?37465683" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 42</h2>
+              <h3>Slide 42 text</h3>
+              <div class="sd-player-slides--text">
+                  データ管理の基本原則
+記録と利用を別の設計にする
+事実の記録の完全性を追求する
+データ利用の多様性に柔軟に対応する
+42
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_42.jpg?37465684" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_42.jpg?37465684" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 43</h2>
+              <h3>Slide 43 text</h3>
+              <div class="sd-player-slides--text">
+                  データの記録と利用を別の設計にする
+記録の完全性と利用の柔軟性は衝突する
+事実の記録の完全性を目指したテーブル設計は、
+データ利用の視点からは最適なテーブル設計ではない
+記録の関心事と利用の関心事を切り離すことで、
+それぞれの関心事に最適な設計を選択しやすくなる
+43
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_43.jpg?37465685" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_43.jpg?37465685" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 44</h2>
+              <h3>Slide 44 text</h3>
+              <div class="sd-player-slides--text">
+                  事実の記録の完全性
+イミュータブル
+記録した事実を変更しない
+NOT NULL
+NULL（不定）という事実はない
+記録の同時性
+異なるタイミングで発生するデータは別テーブルに分ける
+自由度の制限
+可能な限り範囲が狭いデータ型で記録する
+有効なデータを、参照制約とチェック制約で制限する
+44
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_44.jpg?37465686" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_44.jpg?37465686" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 45</h2>
+              <h3>Slide 45 text</h3>
+              <div class="sd-player-slides--text">
+                  記録の完全性を改善する
+• 戦略的に重要な事実の欠落を検知する
+• 記録可能だが、記録されていないデータがないか？
+• 記録しているが、上書きして消失しているデータがないか？
+• 記録しているが、データ型やデータ範囲の制約に問題はないか？
+• 戦略的に重要な事実を完全に記録できるように、アプ
+リケーションとデータベースを設計改善する
+45
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_45.jpg?37465687" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_45.jpg?37465687" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 46</h2>
+              <h3>Slide 46 text</h3>
+              <div class="sd-player-slides--text">
+                  利用の多様性に対応する工夫
+• 第１選択肢：事実の記録から動的に導出する
+• 第２選択肢：事実を記録するタイミングで、参照用の
+データを導出して書き込む（同期、非同期）
+• 記録するデータ空間と、参照するデータ空間は厳密に
+隔離する
+最低限、論理的に分ける、できれば物理的に分ける
+46
+
+              </div>
+            </div>
+          </div>
+          <div class="sd-player-slide js-sd-slide" data-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/slide_46.jpg?37465688" data-preview-url="https://files.speakerdeck.com/presentations/f0b0f899b002434692d4f282e5e2a476/preview_slide_46.jpg?37465688" data-slide-note="" data-links="[]">
+            <div class="sd-player-slides--content visually-hidden">
+              <h2 class="sd-player-slides--heading">Slide 47</h2>
+              <h3>Slide 47 text</h3>
+              <div class="sd-player-slides--text">
+                  利用の多様性に適切に対応する
+• 性能面の問題は、計測してから改善に取り組む
+• あるユースケースに特化したテーブルを他の用途に利
+用しない
+• ユースケースが不明確な汎用的な参照テーブルを作成
+しない
+47
+
+              </div>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div id="fb-root" class=" fb_reset"><div style="position: absolute; top: -10000px; width: 0px; height: 0px;"><div></div></div></div>
+    <script>(function(d, s, id) {
+      var js, fjs = d.getElementsByTagName(s)[0];
+      if (d.getElementById(id)) return;
+      js = d.createElement(s); js.id = id;
+      js.src = "https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.10&appId=249103541794426";
+      fjs.parentNode.insertBefore(js, fjs);
+    }(document, 'script', 'facebook-jssdk'));</script>
+
+    <script>
+    try { window.parent.location.hostname; }
+    catch(e){
+      var accent_color = document.querySelector('meta[name="accent-color"]').content;
+      document.querySelector('.sd-player-scrubber-progress').style.background = accent_color;
+    }
+    </script>
+
+
+  </div>
+    <script src="./stats-066544ee5ddf3e5e4a9c.js"></script>
+  <script data-turbolinks-eval="false">
+    Stats.host = 'speakerdeck.com';
+  </script>
+
+    <script async="" src="./js(2)"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-19290517-2');
+    </script>
+
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9e6fbbe6cd37d4ff',t:'MTc3NTI5OTYzNg=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border: none; visibility: hidden;" src="./saved_resource(3).html"></iframe>
+</body></html>
